@@ -1,0 +1,2 @@
+acquisition_id,channel,host_or_repository,query_endpoint_or_spatial_selection,date_time,date_time_source,filters,coverage,results_or_files,version,access_limitations,operator,operator_source
+EXAMPLE_ONLY_A01,data-catalogue,Example catalogue,Example catchment polygon,not-recorded,unknown,river-flow,unknown,one-example-metadata-record,unknown,metadata-only,unknown,unknown

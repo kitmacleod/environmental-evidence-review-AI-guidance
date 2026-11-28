@@ -1,0 +1,2 @@
+# Hydrology and River-Flow Extension
+Record station/catchment identifiers, observed versus naturalised flow, rating-curve changes and extrapolation, gauge datum/relocation, completeness, infilling, quality flags, hydrological-year and season definitions, abstraction, regulation, catchment change and low-flow uncertainty. For groundwater record borehole construction, datum, aquifer, measurement method, pumping influence, continuity and recharge context.

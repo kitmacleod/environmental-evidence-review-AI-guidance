@@ -1,0 +1,2 @@
+# Environmental Evidence Discovery, Search and Stopping
+Use a suitable frame such as PECO, PICO/PICOS, SPIDER, context-mechanism-outcome or place-variable-period-decision. Build concepts and synonyms, test known sentinel items where available, refine and record service-specific queries. Search relevant scholarly, grey, regulatory, catalogue, monitoring, map, model, local-record and community channels. Label work bounded when access or resources stop it.

@@ -1,0 +1,2 @@
+# Critical Audit of Reports and AI Outputs
+Register target and scope; extract material factual, quantitative, causal, projected, interpretive and recommendation claims; extract cited support and locators; record access depth; test citation existence, accuracy and entailment; identify unsupported wording and omitted uncertainty; seek contrary evidence only where capability permits; provide status, consequence, correction and residual uncertainty.

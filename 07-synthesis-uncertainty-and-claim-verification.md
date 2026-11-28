@@ -1,0 +1,2 @@
+# Synthesis, Uncertainty and Claim Checking
+Build the claim ledger first. Never infer effect or consensus by counting positive, negative or significant studies. Weight trustworthiness, directness, precision, context, scale, independence and compatibility. Use calibrated wording tied to evidence strength. Record claim status, checking method, checker, date source, access depth and human-confirmation status. Self-checking is not independent verification or evidence that an output is trusted.

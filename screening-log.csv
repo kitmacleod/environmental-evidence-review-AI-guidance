@@ -1,0 +1,2 @@
+evidence_id,screening_level,access_depth,criterion_decisions,overall_decision,reason,reviewer_type,reviewer_id,reviewer_id_source,date,date_source,adjudication_status
+EXAMPLE_ONLY_E01,metadata,metadata-only,scope-uncertain,pending,Full documentation unavailable,ai,unknown,unknown,not-recorded,unknown,not-required

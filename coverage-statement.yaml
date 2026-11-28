@@ -1,0 +1,13 @@
+evidence_identified: 0
+evidence_accessible: 0
+access_depth_counts:
+  full-content-reviewed: 0
+  substantive-part-reviewed: 0
+  retrieved-extracts-only: 0
+  snippet-only: 0
+  abstract-or-summary-only: 0
+  metadata-only: 0
+  inaccessible: 0
+  access-depth-unknown: 0
+truncation_or_retrieval_limits: []
+effect_on_conclusions: unknown

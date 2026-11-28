@@ -1,0 +1,2 @@
+# Evidence Access Depth and Provenance Honesty
+Use the exact access-depth and value-source vocabularies. Record pages, sections, tables, fields, records, dates or spatial subsets accessed. `full-content-reviewed` requires a reasonable basis for complete access. Never infer timestamps, identity, operator, model version, result count, checksum, source completeness or verification. Tier B/C outputs report counts by access depth, retrieval limits and consequences.

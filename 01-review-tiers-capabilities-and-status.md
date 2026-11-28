@@ -1,0 +1,2 @@
+# Review Tiers, Capabilities and Status
+Use Tier A for low-consequence orientation, Tier B for structured internal assessment and Tier C for externally accountable or high-consequence work. Escalate by consequence. At S0 record capabilities as `available`, `unavailable`, `restricted` or `unknown`. Ask only what changes the next step; never invent essential Tier B/C scope. Maintain and validate the status asset when resuming.

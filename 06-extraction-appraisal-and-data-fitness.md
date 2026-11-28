@@ -1,0 +1,2 @@
+# Extraction, Appraisal and Data Fitness
+Extract question, identity, source locator, system/sample, sample size, replication, place, period, design, method, variable, units, processing, result, uncertainty, funding/conflicts, limitations, access depth and evidence family. Appraise trustworthiness and directness separately. Assess data lineage, coverage, resolution, gaps, method changes, quality flags, detection limits, transformations, version, licence and reproducibility.
