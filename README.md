@@ -145,5 +145,4 @@ See [CHANGELOG.md](CHANGELOG.md) and [VERSION.md](VERSION.md).
 ## Contributing
 Contributions are welcome, particularly worked examples, adversarial tests, domain extensions, vocabulary improvements, standards mappings and cross-platform results. Distinguish changes to the core contract from methodological references, domain extensions and host-specific adaptations.
 
-## Licence and citation
-No licence is assumed. Add a deliberate `LICENSE` before wider publication. For stable research use, consider GitHub releases, `CITATION.cff` and archival releases through Zenodo or an equivalent repository.
+
